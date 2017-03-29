@@ -1,0 +1,16 @@
+* Developing sharedb-ace
+1. Fork or clone this repo:
+#+BEGIN_SRC sh
+git clone https://github.com/jethrokuan/sharedb-ace.git
+#+END_SRC
+
+#+BEGIN_SRC sh
+cd sharedb-ace && yarn install
+#+END_SRC
+
+** Generating JS Docs
+We generate javascript documentation using inline documentation.
+
+#+BEGIN_SRC sh
+jsdoc source/*.js --destination ./docs/
+#+END_SRC
